@@ -2,13 +2,13 @@ body {
     margin: 0;
     font-family: 'Courier New', monospace;
     height: 100vh;
-    background: url('https://images.unsplash.com/photo-1600163898470-0dcbfeb1fa38?fit=crop&w=1470&q=80') no-repeat center center/cover;
+    background: url('https://images.unsplash.com/photo-1600163898470-0dcbfeb1fa38?fit=crop&w=1470&q=80') 
+        no-repeat center center/cover;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-/* Container Card */
 .container {
     background: rgba(0,0,0,0.85);
     padding: 50px 60px;
@@ -18,7 +18,6 @@ body {
     text-align: center;
 }
 
-/* Title */
 .title {
     color: #0ff;
     text-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
@@ -26,7 +25,6 @@ body {
     font-size: 32px;
 }
 
-/* Inputs */
 .inputs input {
     width: 80px;
     margin: 0 10px;
@@ -45,7 +43,6 @@ body {
     color: #0ff8;
 }
 
-/* Button */
 .btn {
     margin-top: 25px;
     padding: 15px 45px;
@@ -66,7 +63,6 @@ body {
     box-shadow: 0 0 40px #0ff;
 }
 
-/* Display */
 .display {
     margin-top: 35px;
     font-size: 80px;
@@ -76,7 +72,6 @@ body {
     transition: 0.2s;
 }
 
-/* Flash effect when timer ends */
 .flash {
     animation: flash 1s infinite;
 }

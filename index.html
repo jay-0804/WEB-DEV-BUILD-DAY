@@ -6,23 +6,22 @@
 </head>
 <body>
     <div class="container">
-        <div class="card">
-            <h1 class="title">⏳ Hourglass Timer</h1>
+        <h1 class="title">⏳ Hourglass Timer</h1>
 
-            <div class="inputs">
-                <input type="number" id="h" placeholder="HH" min="0">
-                <input type="number" id="m" placeholder="MM" min="0" max="59">
-                <input type="number" id="s" placeholder="SS" min="0" max="59">
-            </div>
-
-            <button id="startBtn" class="btn">Start Timer</button>
-
-            <div class="display" id="display">00:00:00</div>
-
-            <!-- Sounds -->
-            <audio id="alarm" src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" preload="auto"></audio>
-            <audio id="tick" src="https://www.soundjay.com/clock/sounds/clock-ticking-1.mp3" preload="auto"></audio>
+        <div class="inputs">
+            <input type="number" id="h" placeholder="HH" min="0">
+            <input type="number" id="m" placeholder="MM" min="0" max="59">
+            <input type="number" id="s" placeholder="SS" min="0" max="59">
         </div>
+
+        <button id="startBtn" class="btn">Start Timer</button>
+        <button id="resetBtn" class="btn" style="margin-left:10px;">Reset</button>
+
+        <div class="display" id="display">00:00:00</div>
+
+        <!-- WORKING ONLINE SOUNDS -->
+        <audio id="alarm" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+        <audio id="tick" src="https://actions.google.com/sounds/v1/alarms/clock_tick.ogg"></audio>
     </div>
 
     <script src="script.js"></script>
