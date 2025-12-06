@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1600163898470-0dcbfeb1fa38?fit=crop&w=1470&q=80') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container Card */
+.container {
+    background: rgba(0,0,0,0.85);
+    padding: 50px 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 50px #0ff;
+    border: 2px solid #0ff;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    color: #0ff;
+    text-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+/* Inputs */
+.inputs input {
+    width: 80px;
+    margin: 0 10px;
+    padding: 12px;
+    font-size: 22px;
+    text-align: center;
+    background: #000;
+    border: 2px solid #0ff;
+    border-radius: 8px;
+    color: #0ff;
+    box-shadow: 0 0 15px #0ff;
+    outline: none;
+}
+
+.inputs input::placeholder {
+    color: #0ff8;
+}
+
+/* Button */
+.btn {
+    margin-top: 25px;
+    padding: 15px 45px;
+    font-size: 22px;
+    border-radius: 10px;
+    border: 2px solid #0ff;
+    background: #000;
+    color: #0ff;
+    cursor: pointer;
+    box-shadow: 0 0 20px #0ff;
+    transition: 0.3s;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.btn:hover {
+    background: #0ff;
+    color: #000;
+    box-shadow: 0 0 40px #0ff;
+}
+
+/* Display */
+.display {
+    margin-top: 35px;
+    font-size: 80px;
+    color: #0ff;
+    text-shadow: 0 0 30px #0ff, 0 0 50px #0ff;
+    letter-spacing: 3px;
+    transition: 0.2s;
+}
+
+/* Flash effect when timer ends */
+.flash {
+    animation: flash 1s infinite;
+}
+
+@keyframes flash {
+    0%, 100% { color: #0ff; text-shadow: 0 0 30px #0ff, 0 0 50px #0ff; }
+    50% { color: #ff0; text-shadow: 0 0 30px #ff0, 0 0 50px #ff0; }
+}

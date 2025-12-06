@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Neon Hourglass Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">⏳ Hourglass Timer</h1>
+
+            <div class="inputs">
+                <input type="number" id="h" placeholder="HH" min="0">
+                <input type="number" id="m" placeholder="MM" min="0" max="59">
+                <input type="number" id="s" placeholder="SS" min="0" max="59">
+            </div>
+
+            <button id="startBtn" class="btn">Start Timer</button>
+
+            <div class="display" id="display">00:00:00</div>
+
+            <!-- Sounds -->
+            <audio id="alarm" src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" preload="auto"></audio>
+            <audio id="tick" src="https://www.soundjay.com/clock/sounds/clock-ticking-1.mp3" preload="auto"></audio>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
